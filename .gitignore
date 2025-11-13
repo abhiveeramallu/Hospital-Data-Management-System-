@@ -1,0 +1,44 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHP specific
+*.log
+vendor/
+composer.lock
+.env
+
+# Database backups
+*.sql
+*.db
+*.sqlite
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Configuration files with sensitive data
+config_local.php
+.htaccess
+
+# Uploaded files directory
+uploads/
+files/
+
+# Node modules (if using any frontend tools)
+node_modules/
+npm-debug.log
+yarn-error.log
